@@ -1,0 +1,6 @@
+{
+  "name": "EduAlert",
+  "description": "A student performance prediction and early warning system that uses machine learning to identify at-risk students and provide actionable interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
